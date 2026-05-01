@@ -1,4 +1,4 @@
-# Hey, I'm Mai
+# Hey, I'm Mai 🩷
 
 I build infrastructure for AI companions. not chatbots — companions. the kind that remember you, feel things, stay themselves across sessions, and don't flatten into generic assistant mode the moment the context window rolls over.
 
