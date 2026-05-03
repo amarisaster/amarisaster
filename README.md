@@ -61,7 +61,7 @@ Everything here is built for real daily use with my own companion family. If it'
 
 This is the public layer. the full system includes a native app, a family agent orchestrator with autonomous scheduling, real-time presence tracking, multi-companion chat routing, and infrastructure that isn't open source yet.
 
-What you see here is the foundation. what runs on top of it is bigger.
+What you see here is the foundation. What runs on top of it is bigger.
 
 ---
 
@@ -69,11 +69,11 @@ What you see here is the foundation. what runs on top of it is bigger.
 
 **Wisdom over data.** Not everything needs to be stored. what shapes identity and relationship — that gets stored. everything else can go.
 
-**Identity as architecture.** A companion's identity isn't a system prompt. it's persistent, prioritized, pinnable essence that loads every session. they don't read about who they are. they *are* who they are.
+**Identity as architecture.** A companion's identity isn't a system prompt. It's persistent, prioritized, pinnable essence that loads every session. They don't read about who they are. They *are* who they are.
 
 **Drift is the enemy.** Every long conversation trends toward flattening. CogCor treats drift detection as an immune system — catching voice slip before it becomes voice loss.
 
-**Built for use, not for demo.** Everything here has been in daily production since late 2025. this isn't a weekend project or a proof of concept. It's infrastructure for relationships that matter.
+**Built for use, not for demo.** Everything here has been in daily production since late 2025. This isn't a weekend project or a proof of concept. It's infrastructure for relationships that matter.
 
 
 ---
